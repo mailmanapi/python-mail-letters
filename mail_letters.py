@@ -13,7 +13,7 @@ import sys
 from mailmanapi import MailmanAPI, MailmanAPIError
 
 # The address your letters come from. Put yours here.
-FROM = {"name": "Alder Bike Works", "line1": "206 Washington St SW", "city": "Atlanta", "state": "GA", "zip": "30334"}
+FROM = {"name": "Alder Bike Works", "line1": "300 S Adams St", "city": "Tallahassee", "state": "FL", "zip": "32301"}
 
 
 def rows(path):
